@@ -1,59 +1,30 @@
-DIGITAL CONTROLLER – VALIDATION RESULTS
+PROJECT: DIGITAL CONTROLLER (SIMULATED)
 
-1. TEST OBJECTIVE
+1. Simulation Tool:
+   Xilinx Vivado
 
-To verify the functionality of the Digital Controller using Verilog HDL and Xilinx Vivado behavioral simulation.
+2. HDL:
+   Verilog
 
-2. VALIDATION RESULTS
+3. Simulation Status:
+   Behavioral simulation completed successfully.
 
-Test ID    Test Case                  Expected    Observed    Pass/Fail
-T01        Normal input (all zero)    0           0           PASS
-T02        Input combination 2        0           0           PASS
-T03        Input combination 3        0           0           PASS
-T04        Input combination 4        0           0           PASS
-T05        Input combination 5        0           0           PASS
-T06        Input combination 6        0           0           PASS
-T07        Input combination 7        0           0           PASS
-T08        All enabled inputs         1           1           PASS
-T09        Reset active               0           0           PASS
-T10        Reset active               0           0           PASS
-T11        Reset active               0           0           PASS
-T12        Reset active               0           0           PASS
-T13        Reset and enable active    0           0           PASS
-T14        Reset and enable active    0           0           PASS
-T15        Reset and enable active    0           0           PASS
-T16        Reset and enable active    0           0           PASS
+4. Validation Method:
 
-3. OBSERVATION
+- Applied different input combinations through the testbench.
+- Observed corresponding output responses.
+- Compared simulated outputs with expected logic.
+- Checked waveform transitions.
+- Examined unknown-state conditions.
 
-The controller output becomes HIGH (1) only when:
+5. Validation Result:
+   Simulation executed successfully. Output correctness is to be confirmed against the expected truth table.
 
-- Reset = 0
-- Enable = 1
-- Input A = 1
-- Input B = 1
+6. Evidence:
 
-For all remaining input combinations, the output remains LOW (0).
+- Behavioral simulation waveform
+- Testbench source code
+- Verilog design source code
 
-4. VALIDATION SUMMARY
-
-Total test cases: 16
-Expected HIGH cases: 1
-Expected LOW cases: 15
-Passing cases: 16
-Failing cases: 0
-
-5. EVIDENCE
-
-Tool used: Xilinx Vivado Behavioral Simulation
-
-Evidence files:
-
-- waveform.png
-- simulation_output.png
-
-6. CONCLUSION
-
-The Digital Controller was tested using all 16 possible binary input combinations. The simulated output matched the expected truth table for every combination.
-
-The design demonstrated the intended combinational logic functionality.
+7. Limitations:
+   The design was validated through simulation. Physical hardware implementation was not performed.

@@ -1,0 +1,36 @@
+DIGITAL CONTROLLER (SIMULATED)
+
+Assumptions and Design Decisions
+
+1. Assumptions
+
+- The controller operates according to the specified input and output logic.
+- Input signals are applied through a Verilog testbench.
+- The simulation uses valid binary input combinations along with selected unknown-state conditions.
+- The expected output behavior is determined by the design specifications.
+
+2. Design Decisions
+
+- Verilog HDL: Selected to describe and implement the digital controller logic.
+- Xilinx Vivado: Used as the development and simulation environment.
+- Behavioral Simulation: Selected to verify the logical functionality before hardware implementation.
+- Testbench Verification: Used to apply input combinations and observe the corresponding output responses.
+- Waveform Analysis: Used to examine signal transitions and verify the timing and logical behavior.
+
+3. Validation Decisions
+
+- The testbench was used to exercise the design with different input combinations.
+- Actual simulation outputs were compared with expected outputs.
+- Waveforms were examined to identify unexpected output behavior.
+- Unknown-state behavior was considered during verification.
+
+4. Limitations
+
+- The project was validated through software simulation only.
+- Physical FPGA implementation was not performed.
+- Real-time hardware behavior was not evaluated.
+- Simulation results depend on the correctness and completeness of the testbench.
+
+5. Conclusion
+
+The digital controller was successfully implemented using Verilog HDL and simulated using Xilinx Vivado. Behavioral simulation provided a method to examine the controller's logical operation and validate its responses against the expected functionality. The project demonstrates the application of RTL design and testbench-based verification.
