@@ -1,0 +1,44 @@
+TIMING ANALYSIS AND SIMULATION RESULTS
+
+Project: Digital Controller (Simulated)
+HDL: Verilog HDL
+Simulation Tool: Xilinx Vivado
+Simulation Type: Functional / Behavioral Simulation
+
+1. Simulation Timing Configuration
+
+The testbench uses the following timescale declaration:
+
+`timescale 1ns / 1ps
+
+- Time Unit: 1 nanosecond (ns)
+- Time Precision: 1 picosecond (ps)
+- Total Observed Simulation Duration: 160 ns
+
+The simulation waveform was observed over the 160 ns interval to verify the digital controller's input and output behavior.
+
+2. Simulation Results
+
+The digital controller was simulated successfully using the Vivado behavioral simulation environment.
+
+The following observations were recorded:
+
+- All 16 input combinations were tested.
+- Input signal transitions were observed in the simulation waveform.
+- Output responses were compared against the expected truth table.
+- The observed output behavior matched the expected logical operation.
+- No unexpected unknown (X) or high-impedance (Z) output states were observed during the verified test cases.
+
+3. Timing Observation
+
+The waveform's horizontal time axis was used to observe signal transitions and output responses throughout the simulation.
+
+The simulation was completed within the observed 160 ns interval.
+
+4. Conclusion
+
+The functional simulation confirmed that the digital controller operated according to its expected logical behavior for the tested input combinations.
+
+The timing configuration and waveform observations were documented successfully.
+
+Note: This analysis represents functional simulation timing, not physical hardware propagation delay or post-implementation timing analysis.

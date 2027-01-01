@@ -1,0 +1,42 @@
+`timescale 1ns / 1ps
+
+module digital_controller_tb;
+
+reg reset;
+reg enable;
+reg input_a;
+reg input_b;
+
+wire controller_out;
+
+integer i;
+
+digital_controller uut (
+    .reset(reset),
+    .enable(enable),
+    .input_a(input_a),
+    .input_b(input_b),
+    .controller_out(controller_out)
+);
+
+initial begin
+
+    $display("Reset Enable A B | Expected Observed");
+
+    for (i = 0; i < 16; i = i + 1) begin
+
+        {reset, enable, input_a, input_b} = i;
+        #10;
+
+        $display("%b     %b      %b %b |    %b        %b",
+        reset, enable, input_a, input_b,
+        (~reset & enable & input_a & input_b),
+        controller_out);
+
+    end
+
+    $finish;
+
+end
+
+endmodule
